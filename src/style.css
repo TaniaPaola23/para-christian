@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #ffe6ea 0%, #ffc2d1 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  padding: 20px;
+}
+
+.container {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(255, 77, 109, 0.2);
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+}
+
+.hidden {
+  display: none;
+}
+
+h1, h2 {
+  color: #c9184a;
+  margin-bottom: 0.8rem;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  color: #590d22;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.buttons-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  min-height: 50px;
+}
+
+.btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.yes {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+.yes:hover {
+  background-color: #c9184a;
+  transform: scale(1.05);
+}
+
+.no {
+  background-color: #e9ecef;
+  color: #495057;
+}
+
+.ticket {
+  background: #fff0f3;
+  border: 2px dashed #ff4d6d;
+  border-radius: 15px;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  text-align: left;
+  color: #590d22;
+}
+
+.ticket-header {
+  font-weight: 800;
+  color: #c9184a;
+  border-bottom: 1px solid #ffb3c1;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.ticket-body p {
+  margin-bottom: 0.6rem;
+  font-size: 0.95rem;
+}
+
+.ticket-code {
+  margin-top: 1rem;
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: #ff4d6d;
+  text-align: right;
+}
+
+.download {
+  background-color: #590d22;
+  color: white;
+  width: 100%;
+}
