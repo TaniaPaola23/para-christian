@@ -11,8 +11,9 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  overflow: hidden;
-  padding: 20px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: 16px;
   position: relative;
 }
 
@@ -210,4 +211,35 @@ h2 {
 
 .download:hover {
   background-color: #800f2f;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 1.4rem 1.2rem;
+  }
+
+  .sticker-box {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 0.4rem;
+  }
+
+  .sticker-box svg {
+    width: 90px;
+    height: 90px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .ticket {
+    padding: 1rem;
+    margin: 0.8rem 0;
+  }
+
+  .ticket-body p {
+    margin-bottom: 0.45rem;
+    font-size: 0.9rem;
+  }
 }
