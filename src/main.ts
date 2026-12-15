@@ -103,7 +103,7 @@ const noMessages: string[] = [
   '¿Seguro?',
   'Piénsalo bien',
   '¡Casi! Intenta con el otro',
-  'Mira que grande está el otro boton',
+  'Mira que grande está el otro boton'
 ];
 
 let noCount: number = 0;
@@ -160,11 +160,15 @@ btnYes.addEventListener('click', (): void => {
 });
 
 btnDownload.addEventListener('click', async (): Promise<void> => {
-  const canvas = await html2canvas(ticketCard, { scale: 2 });
+  await document.fonts.ready;
+  const canvas = await html2canvas(ticketCard, {
+    scale: 2,
+    backgroundColor: '#fff0f3'
+  });
   const imageURL: string = canvas.toDataURL('image/png');
 
   const link: HTMLAnchorElement = document.createElement('a');
   link.href = imageURL;
-  link.download = 'Vale-Chikistrikis-Christian.png';
+  link.download = 'Vale-Oficial-Christian.png';
   link.click();
 });

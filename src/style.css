@@ -173,6 +173,13 @@ h2 {
   color: #590d22;
 }
 
+.ticket,
+.ticket * {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+  letter-spacing: normal !important;
+  word-spacing: normal !important;
+}
+
 .ticket-header {
   font-weight: 700;
   color: #c9184a;
@@ -189,7 +196,7 @@ h2 {
 
 .ticket-code {
   margin-top: 0.9rem;
-  font-family: monospace;
+  font-family: monospace !important;
   font-size: 0.85rem;
   color: #ff4d6d;
   text-align: right;
