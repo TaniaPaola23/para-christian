@@ -4,26 +4,51 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Para Christian</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <main id="question-screen" class="container">
-      <h1> Hola Christian tengo una pregunta importante</h1>
+    <div class="bg-hearts" aria-hidden="true">
+      <span>❤️</span><span>💖</span><span>💕</span><span>💗</span>
+      <span>❤️</span><span>💖</span><span>💕</span><span>💗</span>
+    </div>
+
+    
+    <section id="intro-screen" class="container fade-in">
+      <div class="envelope-icon">💌</div>
+      <p id="intro-text" class="intro-message">Oye Christian...</p>
+      <button id="btn-next" class="btn yes">Continuar </button>
+    </section>
+
+    <main id="question-screen" class="container hidden">
+
+      <div id="sticker-box" class="sticker-box"></div>
+
+      <h1>Hola Christian, tengo una pregunta importante para ti...</h1>
       <p class="subtitle">¿Quieres ser mi chikistrikis?</p>
-      
+
       <div class="buttons-wrapper">
-        <button id="btn-yes" class="btn yes">¡Si claro! </button>
+        <button id="btn-yes" class="btn yes">¡Sii claro! </button>
         <button id="btn-no" class="btn no">No</button>
       </div>
     </main>
 
     <section id="ticket-screen" class="container hidden">
-      <h2>¡Sabia que dirias que si :3</h2>
-      
+      <div id="sticker-happy-box" class="sticker-box"></div>
+      <h2>Sabia que dirias que siii jaja</h2>
+
       <div id="ticket-card" class="ticket">
-        <div class="ticket-header"> VALE OFICIAL DE NOVIAZGO </div>
+        <div class="ticket-header">VALE OFICIAL DE CHIKISTRIKIS</div>
         <div class="ticket-body">
-          <p><strong>Válido para:</strong> Christian</p>
-          <p><strong>Incluye:</strong> Nuestra primera cita oficial como novios (comida, besos y abrazos).</p>
+          <p><strong>Válido para:</strong> Christian :3</p>
+          <p>
+            <strong>Incluye:</strong> Nuestra primera cita oficial como
+            pareja (muchos abrazos y besos).
+          </p>
           <p><strong>Fecha de emisión:</strong> <span id="current-date"></span></p>
           <p class="ticket-code">ID: LOVE-2026-TS</p>
         </div>
